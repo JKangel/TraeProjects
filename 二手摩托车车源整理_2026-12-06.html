@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>公开二手摩托车车源整理 · 2026-12-06</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#1f2430; --sub:#5b6472;
+    --line:#e6e9ef; --brand:#c0392b; --brand2:#7a1f1f;
+    --tag-bg:#fdf0ef; --tag-ink:#b03a2e;
+    --ok:#1e8449; --warn:#b9770e;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.6; font-size:14px;
+  }
+  .wrap{max-width:1500px; margin:0 auto; padding:28px 20px 60px}
+  header.top{
+    background:linear-gradient(135deg,#2b2f3a 0%,#1f2430 60%,#3a2020 100%);
+    color:#fff; border-radius:14px; padding:26px 28px; margin-bottom:20px;
+  }
+  header.top h1{margin:0 0 6px; font-size:22px; letter-spacing:.5px}
+  header.top .meta{font-size:13px; color:#c9cfd8}
+  .stats{display:flex; flex-wrap:wrap; gap:12px; margin-top:16px}
+  .stat{background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14); border-radius:10px; padding:10px 16px; min-width:120px}
+  .stat b{display:block; font-size:20px; color:#fff}
+  .stat span{font-size:12px; color:#c9cfd8}
+  .block{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:18px}
+  .block h2{margin:0 0 10px; font-size:16px}
+  .block h2::before{content:""; display:inline-block; width:4px; height:15px; background:var(--brand); border-radius:2px; margin-right:8px; vertical-align:-2px}
+  .block p{margin:6px 0; color:var(--sub); font-size:13px}
+  .src-list{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:10px; margin-top:8px}
+  .src{border:1px solid var(--line); border-radius:9px; padding:10px 12px; background:#fafbfc}
+  .src b{font-size:13px}
+  .src small{display:block; color:var(--sub); font-size:12px; margin-top:2px}
+  .note-warn{background:#fff9ec; border:1px solid #f3e2bf; color:#8a6a1f; border-radius:9px; padding:10px 14px; font-size:12.5px; margin-top:8px}
+  .table-scroll{overflow-x:auto; border:1px solid var(--line); border-radius:12px; background:#fff}
+  table{border-collapse:collapse; width:100%; min-width:1350px; font-size:12.5px}
+  thead th{
+    position:sticky; top:0; background:#2b2f3a; color:#fff; text-align:left;
+    padding:10px 10px; font-weight:600; white-space:nowrap; font-size:12px;
+  }
+  tbody td{padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top}
+  tbody tr:nth-child(even){background:#fafbfc}
+  tbody tr:hover{background:#fff6f5}
+  .idx{color:var(--sub); font-variant-numeric:tabular-nums}
+  .name{font-weight:600; color:#222}
+  .price{color:var(--brand); font-weight:700; white-space:nowrap}
+  .missing{color:#9aa3b0; font-style:italic}
+  .badge{display:inline-block; font-size:11px; padding:1px 7px; border-radius:20px; background:var(--tag-bg); color:var(--tag-ink); white-space:nowrap}
+  .badge.mf{background:#eaf3ff; color:#1d6fb8}
+  .badge.w58{background:#fff0e6; color:#c26a10}
+  .badge.gl{background:#e9f7ef; color:#1e8449}
+  .badge.gt{background:#f1eafd; color:#6c3fd1}
+  .new{color:var(--ok); font-weight:600}
+  .legend{display:flex; flex-wrap:wrap; gap:14px; font-size:12px; color:var(--sub); margin-top:10px}
+  .legend span b{color:var(--ink)}
+  footer{color:#8a92a0; font-size:12px; text-align:center; margin-top:26px; line-height:1.9}
+  ul.tips{margin:8px 0 0 18px; padding:0; color:var(--sub); font-size:12.5px}
+  ul.tips li{margin:4px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <h1>公开可获取的二手摩托车车源整理</h1>
+    <div class="meta">检索日期：2026-12-06（Asia/Shanghai） · 范围：中国大陆二手交易平台与本地生活/分类信息平台的公开车源 · 已完成跨平台去重</div>
+    <div class="stats">
+      <div class="stat"><b>68</b><span>去重后车源条数</span></div>
+      <div class="stat"><b>4</b><span>有效数据来源平台</span></div>
+      <div class="stat"><b>9</b><span>核心字段（含来源）</span></div>
+      <div class="stat"><b>北京为主</b><span>摩托范默认展示城市</span></div>
+    </div>
+  </header>
+
+  <div class="block">
+    <h2>数据来源与方法说明</h2>
+    <p>通过公开搜索入口抓取各平台当日可检索到的车源信息；对 <b>摩托范（58moto.com）</b> 的结构化列表、<b>58同城</b> 二手摩托车频道、<b>桂林生活网分类信息</b>、<b>桂途出行同城</b> 进行去重合并。字段做标准化后统一呈现，原始缺失字段一律标注“未注明”。</p>
+    <div class="src-list">
+      <div class="src"><b><span class="badge mf">摩托范</span> 58moto.com</b><small>垂直摩托交易平台，字段最全（上牌日期／里程／过户次数／价格）。共收录 40 条，默认展示北京最新车源；详情页与联系方式需在 App 内查看。</small></div>
+      <div class="src"><b><span class="badge w58">58同城</span> 58.com/danche</b><small>本地生活综合平台二手摩托车频道，含个人与车商发布。共收录 16 条；多为描述性文字，价格/日期披露不一。</small></div>
+      <div class="src"><b><span class="badge gl">桂林生活网</span> 2shou.guilinlife.com</b><small>地方分类信息平台，个人车源多、卖家与电话公开。共收录 11 条。</small></div>
+      <div class="src"><b><span class="badge gt">桂途出行</span> 同城小程序</b><small>本地同城平台，共收录 1 条（原文信息截断）。</small></div>
+    </div>
+    <div class="note-warn">
+      未纳入的常见平台：<b>闲鱼、转转、瓜子二手车、摩托车之家/摩托邦</b> 等。这些平台的个人车源详情与联系方式需登录 App 或受反爬限制，公开网页检索无法获得可核验的单条车源，故未编造填充。如需覆盖，建议在 App 内按城市筛选后补充。
+    </div>
+  </div>
+
+  <div class="block">
+    <h2>字段口径与局限</h2>
+    <ul class="tips">
+      <li><b>出厂日期</b>：各平台普遍只披露“上牌日期”，出厂日期几乎不公开，故绝大多数标注“未注明”。</li>
+      <li><b>车况</b>：摩托范仅以上架标记（如“准新车”“新上架”）间接体现；58同城/地方平台多为卖家自述文字，未经核实。</li>
+      <li><b>出售人信息</b>：摩托范与58同城多为“个人/商家，需 App 内联系”，出于隐私不展示真实姓名与电话（地方平台除外）。</li>
+      <li><b>备注</b>：优先补充里程、过户次数、事故、改装、保养、年检等有助于判断车况的信息；原始信息缺失即标“未注明”。</li>
+      <li>价格均为卖家挂牌价，非成交价；“公里/里程”以原文为准，未做换算校验。</li>
+    </ul>
+    <div class="legend">
+      <span><b>未注明</b>：原始来源无该项信息</span>
+      <span><span class="badge mf">摩托范</span> <span class="badge w58">58同城</span> <span class="badge gl">桂林生活网</span> <span class="badge gt">桂途出行</span>：来源平台</span>
+    </div>
+  </div>
+
+  <div class="block">
+    <h2>结构化车源明细（去重后 68 条）</h2>
+    <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th><th>摩托类型</th><th>名称</th><th>二手车地址</th><th>车况</th>
+          <th>出厂日期</th><th>上牌日期</th><th>价格</th><th>出售人信息</th><th>备注（里程/过户/事故/改装/保养/年检）</th><th>来源</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- 摩托范 -->
+        <tr><td class="idx">1</td><td>街车（复古）</td><td class="name">无极 500AC</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2022年01月</td><td class="price">¥7,600</td><td class="missing">未注明（摩托范车源，App内联系）</td><td>里程 15,700 公里；0 次过户</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">2</td><td>复古街车</td><td class="name">贝纳利 幼狮 Leoncino 500（2019款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2020年05月</td><td class="price">¥6,200</td><td class="missing">未注明</td><td>里程 4,900 公里；0 次过户</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">3</td><td>拉力/ADV</td><td class="name">凯越 500X 探险版（2019款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2019年11月</td><td class="price">¥9,600</td><td class="missing">未注明</td><td>里程 19,000 公里；0 次过户</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">4</td><td>街车</td><td class="name">春风 450NK（2026款）</td><td>北京市</td><td>平台标注“准新车”</td><td class="missing">未注明</td><td>2026年07月</td><td class="price">¥21,000</td><td class="missing">未注明</td><td>里程 430 公里；0 次过户；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">5</td><td>拉力/ADV</td><td class="name">贝纳利 金鹏 TRK502X 高配版（2020款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2020年10月</td><td class="price">¥12,200</td><td class="missing">未注明</td><td>里程 21,100 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">6</td><td>巡航</td><td class="name">晓星 GV300S</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2021年05月</td><td class="price">¥5,200</td><td class="missing">未注明</td><td>里程 8,700 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">7</td><td>街车</td><td class="name">凯旋 Trident 660（2022款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2022年03月</td><td class="price">¥27,500</td><td class="missing">未注明</td><td>里程 27,000 公里；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">8</td><td>拉力/ADV</td><td class="name">升仕 703F 全新升级版(19寸)（2026款）</td><td>北京市（冀R牌照）</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2026年03月</td><td class="price">¥36,500</td><td class="missing">未注明</td><td>里程 21,000 公里；<span class="new">新上架</span>；冀R牌</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">9</td><td>仿赛</td><td class="name">春风 675SR-R（2024款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2025年01月</td><td class="price">¥25,500</td><td class="missing">未注明</td><td>里程 21,000 公里；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">10</td><td>巡航</td><td class="name">无极 CU625 自动挡（2026款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2026年07月</td><td class="price">¥25,300</td><td class="missing">未注明</td><td>里程 4,100 公里；0 次过户；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">11</td><td>拉力/ADV</td><td class="name">贝纳利 TRK552X 越野款(含三箱)（2026款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2026年03月</td><td class="price">¥19,800</td><td class="missing">未注明</td><td>里程 6,500 公里；0 次过户；<span class="new">新上架</span>；含三箱</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">12</td><td>拉力/ADV</td><td class="name">宝马 R 1300 GS Adventure 探险版（2025款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2026年01月</td><td class="price">¥248,000</td><td class="missing">未注明</td><td>里程 25,500 公里；0 次过户；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">13</td><td>踏板</td><td class="name">豪爵 ADX125</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2025年10月</td><td class="price">¥8,000</td><td class="missing">未注明</td><td>里程 4,907 公里；0 次过户；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">14</td><td>踏板（复古）</td><td class="name">VESPA GTS Super Sport 300 科技版（2020款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2020年07月</td><td class="price">¥15,800</td><td class="missing">未注明</td><td>里程 19,000 公里；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">15</td><td>踏板</td><td class="name">宗申比亚乔 CITY FLY 150</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2020年05月</td><td class="price">¥2,000</td><td class="missing">未注明</td><td>里程 38,475 公里；0 次过户；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">16</td><td>仿赛/街跑</td><td class="name">本田 CBR650R（2020款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2020年12月</td><td class="price">¥25,800</td><td class="missing">未注明</td><td>里程 24,000 公里；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">17</td><td>街车</td><td class="name">春风 800NK（2025款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2026年03月</td><td class="price">¥37,800</td><td class="missing">未注明</td><td>里程 1,847 公里；0 次过户；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">18</td><td>仿赛</td><td class="name">春风 675SR-R（2026款）</td><td>北京市</td><td>平台标注“准新车”</td><td class="missing">未注明</td><td>2026年07月</td><td class="price">¥36,800</td><td class="missing">未注明</td><td>里程 2,295 公里；0 次过户</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">19</td><td>踏板</td><td class="name">新大洲本田 NS125D（2019款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2020年08月</td><td class="price">¥2,500</td><td class="missing">未注明</td><td>里程 46,000 公里；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">20</td><td>街车</td><td class="name">豪爵 DN150</td><td>北京市</td><td>平台标注“准新车”</td><td class="missing">未注明</td><td>2026年07月</td><td class="price">¥9,000</td><td class="missing">未注明</td><td>里程 127 公里；0 次过户；<span class="new">新上架</span></td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">21</td><td>复古/街车</td><td class="name">高金 GK400</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2024年07月</td><td class="price">¥11,800</td><td class="missing">未注明</td><td>里程 6,000 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">22</td><td>仿赛</td><td class="name">本田 CBR650R（2022款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2023年01月</td><td class="price">¥36,500</td><td class="missing">未注明</td><td>里程 12,000 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">23</td><td>拉力/ADV</td><td class="name">春风 700MT LOBOO三箱版（2025款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2025年02月</td><td class="price">¥23,800</td><td class="missing">未注明</td><td>里程 6,600 公里；含三箱</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">24</td><td>大踏板</td><td class="name">雅马哈 XMAX 300（2023款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2023年05月</td><td class="price">¥39,800</td><td class="missing">未注明</td><td>里程 14,000 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">25</td><td>巡航/Bobber</td><td class="name">凯旋 Bonneville Bobber Black（2019款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2020年08月</td><td class="price">¥45,800</td><td class="missing">未注明</td><td>里程 12,300 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">26</td><td>巡航</td><td class="name">印第安 侦察兵 Scout Bobber（2022款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2022年06月</td><td class="price">¥57,800</td><td class="missing">未注明</td><td>里程 9,512 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">27</td><td>复古/Scrambler</td><td class="name">宝马 R NineT Scrambler 辐条轮版（2020款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2019年05月</td><td class="price">¥58,800</td><td class="missing">未注明</td><td>里程 1,821 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">28</td><td>仿赛</td><td class="name">春风 675SR-R</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2025年08月</td><td class="price">¥29,800</td><td class="missing">未注明</td><td>里程 8,000 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">29</td><td>仿赛</td><td class="name">阿普利亚 RS 660（2023款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2023年05月</td><td class="price">¥46,800</td><td class="missing">未注明</td><td>里程 8,409 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">30</td><td>复古/街车</td><td class="name">五羊本田 CGX150 特别版（2024款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2024年11月</td><td class="price">¥7,000</td><td class="missing">未注明</td><td>里程 7,982 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">31</td><td>巡航/Bobber</td><td class="name">凯旋 Bonneville Bobber</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2020年11月</td><td class="price">¥49,800</td><td class="missing">未注明</td><td>里程 4,000 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">32</td><td>踏板</td><td class="name">济南铃木 优驿 UE125T 特别版（2024款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2026年04月</td><td class="price">¥5,500</td><td class="missing">未注明</td><td>里程 1,900 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">33</td><td>巡航</td><td class="name">QJMOTOR 闪300 链条版（2022款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2022年08月</td><td class="price">¥8,600</td><td class="missing">未注明</td><td>里程 13,400 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">34</td><td>巡航</td><td class="name">豪爵 TR300 旅行版（2022款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2023年04月</td><td class="price">¥5,555</td><td class="missing">未注明</td><td>里程 4,000 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">35</td><td>街车</td><td class="name">春风 250NK</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2020年11月</td><td class="price">¥3,500</td><td class="missing">未注明</td><td>里程 1,136 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">36</td><td>拉力/ADV</td><td class="name">豪爵铃木 DL250-C 三箱版（2021款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2021年07月</td><td class="price">¥9,800</td><td class="missing">未注明</td><td>里程 22,300 公里；含三箱</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">37</td><td>拉力/ADV</td><td class="name">无极 DS525X 公路征途版(带三箱)（2024款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2025年03月</td><td class="price">¥23,800</td><td class="missing">未注明</td><td>里程 9,000 公里；含三箱</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">38</td><td>踏板</td><td class="name">雅马哈 NMAX</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2020年09月</td><td class="price">¥10,800</td><td class="missing">未注明</td><td>里程 7,248 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">39</td><td>仿赛</td><td class="name">春风 675SR-R（2024款）</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2024年10月</td><td class="price">¥26,800</td><td class="missing">未注明</td><td>里程 7,880 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+        <tr><td class="idx">40</td><td>仿赛</td><td class="name">川崎 ZX-4R</td><td>北京市</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2025年07月</td><td class="price">¥44,500</td><td class="missing">未注明</td><td>里程 12,000 公里</td><td><span class="badge mf">摩托范</span></td></tr>
+
+        <!-- 58同城 -->
+        <tr><td class="idx">41</td><td>巡航/旅行</td><td class="name">春风 TR650（650TR 系列）</td><td>北京</td><td>车况非常好</td><td class="missing">未注明</td><td>2015年06月</td><td class="price">¥38,000</td><td>个人卖家（本人一手）</td><td>里程 17,000 公里；本人一手车</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">42</td><td>踏板</td><td class="name">个人急转踏板车（型号未注明）</td><td>苏州</td><td>手续齐全（其余未注明）</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥1,080</td><td>个人卖家</td><td class="missing">其他未注明</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">43</td><td>大排量机车</td><td class="name">婷婷机车总店在售车型（型号未注明）</td><td>广州</td><td>车况九成</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥10,800</td><td>车商（婷婷机车总店）</td><td>未注明</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">44</td><td class="missing">未注明</td><td class="name">帅气摩托（型号未注明）</td><td>延边</td><td>成色很新、骑行少</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥6,900</td><td>个人卖家</td><td>未注明</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">45</td><td>多款（踏板/跨骑/弯梁等）</td><td class="name">新耐骑 50-150 二手摩托（多款）</td><td>淄博</td><td>车况成色好、手续全</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥1,234 起</td><td>车商</td><td>含全新库存、鬼火等；手续齐全</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">46</td><td>多款</td><td class="name">均安摩托车实体店（多款）</td><td>佛山</td><td>款式齐全（车况未注明）</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥900 起</td><td>车商</td><td>带发票；可全国物流到家</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">47</td><td>仿赛/踏板</td><td class="name">小李赛车族（公路赛、踏板，150-650cc）</td><td>长沙</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥3,680</td><td>车商（厂家驻湘直销店）</td><td>新车/二手车均可，大量批发零售</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">48</td><td>多款</td><td class="name">速控机车俱乐部在售车型（新车二手车）</td><td>长沙</td><td>送质保、送改装</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥2,480 起</td><td>车商</td><td>可分期、可刷卡；长沙包送</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">49</td><td>弯梁</td><td class="name">大阳 弯梁110</td><td>吉林</td><td>手续齐全；机器变速箱良好、不烧机油</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥5,300</td><td>车商</td><td>可看车，价格可议</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">50</td><td>踏板</td><td class="name">雅马哈（小踏板，型号未注明）</td><td>常德</td><td>家用两年、九成新、手续齐全</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥3,680</td><td>个人卖家</td><td>已购汽车，闲置出售</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">51</td><td>仿赛</td><td class="name">北极光/地平线 350 双缸高配</td><td>郑州</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥6,000</td><td>车商</td><td>支持分期</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">52</td><td class="missing">未注明</td><td class="name">“两年的A1”（型号未注明）</td><td>重庆</td><td>手续齐全、可过户、内外9成新、无问题</td><td class="missing">未注明</td><td class="missing">约2年车龄</td><td class="price">¥7,800</td><td>个人卖家</td><td>可过户；9成新</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">53</td><td>大踏板</td><td class="name">光阳 S400 大踏板</td><td>常州（平台未明示城市）</td><td class="missing">未注明</td><td class="missing">未注明</td><td>约2025年（不到两年）</td><td class="missing">未注明</td><td>车商</td><td>里程 4,000 公里；坐垫加热、手把加热</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">54</td><td>巡航</td><td class="name">钱江 闪250</td><td class="missing">未注明</td><td>准新车</td><td class="missing">未注明</td><td>2024年06月</td><td class="missing">未注明</td><td>车商</td><td>里程 300 公里；因工作原因出售</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">55</td><td>街车</td><td class="name">春风 NK150（2022年）</td><td class="missing">未注明</td><td>有过一次倒车、精品车况</td><td class="missing">未注明</td><td>2022年</td><td class="missing">未注明</td><td>车商</td><td>二手户；实表 8,000 公里；一次倒车</td><td><span class="badge w58">58同城</span></td></tr>
+        <tr><td class="idx">56</td><td>踏板</td><td class="name">五羊本田 雅志110</td><td class="missing">未注明</td><td>有手续</td><td class="missing">未注明</td><td>2018年01月（购入）</td><td class="missing">未注明</td><td>车商</td><td>国四排放标准</td><td><span class="badge w58">58同城</span></td></tr>
+
+        <!-- 桂林生活网 -->
+        <tr><td class="idx">57</td><td>踏板</td><td class="name">标致（标志）150 踏板</td><td>桂林</td><td>无任何事故</td><td class="missing">未注明</td><td>2022年</td><td class="price">¥8,999</td><td>卖家“城隅进小船”，电话 13737305988</td><td>里程 9,000+ 公里</td><td><span class="badge gl">桂林生活网</span></td></tr>
+        <tr><td class="idx">58</td><td>踏板（复古）</td><td class="name">嘉陵 轻便摩托车（2024年8月车）</td><td>桂林</td><td>近新（原装车胎毛尚在）</td><td class="missing">未注明</td><td>2024年08月</td><td class="price">¥1,880</td><td>卖家“lo001”，电话 19377315001</td><td>省油耐磨、原装车胎</td><td><span class="badge gl">桂林生活网</span></td></tr>
+        <tr><td class="idx">59</td><td>踏板</td><td class="name">雅马哈 巧格125</td><td>桂林</td><td>车况好、发动机巅峰</td><td class="missing">未注明</td><td>2022年</td><td class="price">¥4,500</td><td>卖家“庆哥”，电话 18174193350</td><td>好开省油，可试车</td><td><span class="badge gl">桂林生活网</span></td></tr>
+        <tr><td class="idx">60</td><td>踏板</td><td class="name">铃木 优优 UU125T-2</td><td>桂林</td><td>个人自用车</td><td class="missing">未注明</td><td>2020年09月03日</td><td class="price">¥3,680</td><td>卖家“qihangbo”，电话 13768711541</td><td>桂C牌照；里程 2 万+ 公里；超级芯发动机</td><td><span class="badge gl">桂林生活网</span></td></tr>
+        <tr><td class="idx">61</td><td>街车/旅行</td><td class="name">铃木 GW250F</td><td>桂林</td><td>车况特好</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥6,500</td><td>卖家“天道酬勤6”，电话 18278379271</td><td>加装原装博世 ABS 前后刹联动；可进藏</td><td><span class="badge gl">桂林生活网</span></td></tr>
+        <tr><td class="idx">62</td><td class="missing">未注明</td><td class="name">自用摩托车（型号未注明）</td><td>桂林</td><td>仅用一年、较新</td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥20,000</td><td>卖家“雷锋空调”，电话 15977438968</td><td>年检、保险均未过期</td><td><span class="badge gl">桂林生活网</span></td></tr>
+        <tr><td class="idx">63</td><td>弯梁</td><td class="name">铃木 弯梁 赛胜110</td><td>桂林</td><td>全车原版原漆无事故；<b>已报废</b></td><td class="missing">未注明</td><td class="missing">未注明</td><td class="price">¥590</td><td>卖家“扫描一下”，电话 15877022724</td><td>里程 59,208 公里；已报废；图片为借用</td><td><span class="badge gl">桂林生活网</span></td></tr>
+        <tr><td class="idx">64</td><td class="missing">未注明</td><td class="name">精品摩托车（私家车，型号未注明）</td><td>桂林</td><td>很新、骑行很少</td><td class="missing">未注明</td><td>2016年08月</td><td class="price">¥2,500</td><td>卖家“新生活新开始”，电话 15907836798</td><td>朋友的车代售</td><td><span class="badge gl">桂林生活网</span></td></tr>
+        <tr><td class="idx">65</td><td>踏板</td><td class="name">摩途威拉比 150</td><td>桂林</td><td class="missing">未注明</td><td class="missing">未注明</td><td>2022年</td><td class="price">¥3,800</td><td>卖家“有色有声”，电话 13397731625</td><td>光阳150战斧发动机；无钥匙启动；因外出转让</td><td><span class="badge gl">桂林生活网</span></td></tr>
+        <tr><td class="idx">66</td><td>街车</td><td class="name">升仕 310R</td><td>桂林</td><td>很少开、长期地库停放</td><td class="missing">未注明</td><td>2019年（车龄）</td><td class="price">¥6,800</td><td>卖家“yisure”，电话 13457308138</td><td>可过户；保险仍有效</td><td><span class="badge gl">桂林生活网</span></td></tr>
+        <tr><td class="idx">67</td><td>大踏板</td><td class="name">光阳 ST250</td><td>桂林</td><td>无任何事故</td><td class="missing">未注明</td><td>2023年07月</td><td class="price">¥22,168</td><td>卖家“CSXX803000”，电话 18877383561</td><td>一直在光阳售后每 2,000 公里保养；通勤使用无长途</td><td><span class="badge gl">桂林生活网</span></td></tr>
+
+        <!-- 桂途出行 -->
+        <tr><td class="idx">68</td><td>巡航/自动挡</td><td class="name">奔达 350 自动挡</td><td class="missing">未注明</td><td>无事故、无泡水</td><td class="missing">未注明</td><td>2025年09月（购入）</td><td class="missing">未注明</td><td>个人卖家</td><td>手续齐全、可正常过户；里程未注明（原文截断）</td><td><span class="badge gt">桂途出行</span></td></tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+
+  <div class="block">
+    <h2>补充说明与风险提示</h2>
+    <ul class="tips">
+      <li>本表为“公开可获取”信息的客观汇总，车况描述多来自卖家或平台自述，<b>均未经第三方检测核实</b>，成交前务必实地看车、试车、核对证件（登记证书/行驶证/车架号/发动机号）。</li>
+      <li>第 63 条（桂林·铃木赛胜110）车辆已报废，第 54/58/62 条为“准新/近新”车源，请按需甄别。</li>
+      <li>摩托范 40 条均为平台“最新车源”列表（默认北京），其中标记“新上架/准新车”者时效性更强；价格随行情浮动，以实际挂牌为准。</li>
+      <li>部分 58同城 条目为车商/分期广告（如第 45-48、51 条），非严格意义的个人二手单台车源，需进一步甄别。</li>
+      <li>去重规则：同一“品牌+型号+上牌月份+里程”视为同一条，跨平台重复者仅保留信息来源更完整的一条。</li>
+    </ul>
+  </div>
+
+  <footer>
+    生成于 2026-12-06 · 数据来自公开网页检索（摩托范 58moto.com / 58同城 58.com / 桂林生活网 2shou.guilinlife.com / 桂途出行）<br>
+    本表仅供信息参考，不构成任何交易建议。价格、里程、车况等信息请以卖家及平台实时披露为准。
+  </footer>
+
+</div>
+</body>
+</html>
